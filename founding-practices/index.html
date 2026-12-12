@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founding Practice Programme | Vellichor Rota</title>
+<meta name="description" content="Become a Vellichor Founding Practice: three months free, 30% off while you stay subscribed, and a say in how Vellichor Rota develops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@500;600&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500&amp;display=swap">
+<style>
+/* Hallmark · shape: Conversational FAQ (draw adedb4, job: book a demo) · genre: modern-minimal · theme: brand · redesign: full
+ * paper: oklch(0.99 0.003 230) · accent: oklch(0.79 0.13 185) · display: Rethink Sans · body: DM Sans · hero: Index · nav: slab · footer: mast · signature: the example rota week, with each GP’s appointments left set large
+ * axes: light/grotesk-sans/chromatic-teal · posture: Index · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E3 S4 R4 V3 · weakest: E (no photographs or real screenshots yet), the hero shows the product’s own output built in markup until a real screenshot replaces it */
+/* Hallmark · answered 19 (hero second action) · the old page’s own See how it works link, kept as wiring · answered 41 · accent-ink never sits on accent · answered F4 · ink fills on light paper, accent fills on navy: one role, inverted per surface */
+/* Hallmark · dropped the stats strip as its own band · its four figures now answer the first question */
+/* unslop by @heydamir (CC BY 4.0) · direction: exact, calm, a little warm · world: the practice office, the printed weekly rota on the wall · moment: the rota week · signature: appointments left */
+:root{
+  --color-paper:#ffffff;
+  --color-surface:#f3f6f8;
+  --color-ink:#0d1b2a;
+  --color-ink-deep:#060f18;
+  --color-text-2:#334155;
+  --color-muted:#5b6b7d;
+  --color-on-ink:#f1f5f9;
+  --color-on-ink-muted:#a9b6c6;
+  --color-line:rgba(13,27,42,0.1);
+  --color-line-strong:rgba(13,27,42,0.18);
+  --color-line-on-ink:rgba(241,245,249,0.12);
+  --color-accent:#22d3cb;
+  --color-accent-ink:#0a7c77;
+  --color-train:#ccf4f2;
+  --color-train-ink:#0b5f5c;
+  --color-meet:#e2e8f0;
+  --color-meet-ink:#334155;
+  --color-leave-line:#94a3b8;
+  --font-display:'Rethink Sans', system-ui, sans-serif;
+  --font-body:'DM Sans', system-ui, sans-serif;
+  --radius-control:8px;
+  --radius-card:12px;
+  --ease-out:cubic-bezier(0.22,1,0.36,1);
+  --dur-short:160ms;
+}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--color-paper);color:var(--color-ink);font-family:var(--font-body)}
+a{color:var(--color-accent-ink)}a:hover{color:var(--color-ink)}
+h1,h2,h3{overflow-wrap:break-word;min-width:0;text-wrap:balance}
+::selection{background:var(--color-train);color:var(--color-ink)}
+html{scrollbar-color:var(--color-leave-line) var(--color-surface)}
+.btn-accent,.btn-ink,.btn-line{white-space:nowrap}
+.btn-accent:active,.btn-ink:active,.btn-line:active,button:active{transform:scale(0.98)}
+button:disabled{opacity:0.5;cursor:not-allowed}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--color-accent-ink);outline-offset:3px;border-radius:var(--radius-control)}
+.on-ink a:focus-visible,.on-ink button:focus-visible{outline-color:var(--color-accent)}
+.nav-link{color:var(--color-on-ink-muted);text-decoration:none;transition:color var(--dur-short) var(--ease-out)}
+.nav-link:hover{color:var(--color-on-ink)}
+.btn-accent{background:var(--color-accent);color:var(--color-ink);transition:background-color var(--dur-short) var(--ease-out),transform var(--dur-short) var(--ease-out)}
+.btn-accent:hover{background:var(--color-on-ink);color:var(--color-ink)}
+.btn-ink{background:var(--color-ink);color:var(--color-paper);transition:background-color var(--dur-short) var(--ease-out)}
+.btn-ink:hover{background:var(--color-text-2);color:var(--color-paper)}
+.btn-line{border:1px solid var(--color-line-strong);color:var(--color-ink);transition:border-color var(--dur-short) var(--ease-out)}
+.btn-line:hover{border-color:var(--color-ink);color:var(--color-ink)}
+.text-link{color:var(--color-accent-ink);text-underline-offset:3px}
+.text-link:hover{color:var(--color-ink)}
+.qa{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+.faq-plus{transition:transform var(--dur-short) var(--ease-out)}
+details[open] .faq-plus{transform:rotate(45deg)}
+@media (prefers-reduced-motion: reduce){.faq-plus,.nav-link,.btn-accent,.btn-ink,.btn-line{transition:none}.btn-accent:active,.btn-ink:active,.btn-line:active,button:active{transform:none}}
+@media (max-width: 860px){.qa{grid-template-columns:minmax(0,1fr);gap:24px}.two{grid-template-columns:minmax(0,1fr)}.plans{grid-template-columns:minmax(0,1fr)}.nav-links{display:none}}
+
+.wrap{max-width:1200px;margin:0 auto}
+.sec{padding:112px 32px}
+.sec.surface{background:var(--color-surface)}
+.lead{font-family:var(--font-display);font-weight:500;font-size:24px;line-height:1.35;color:var(--color-ink);margin:0 0 16px}
+.body{font-size:17px;color:var(--color-text-2);max-width:640px;margin:0 0 24px}
+.h2{font-family:var(--font-display);font-weight:600;font-size:40px;line-height:1.1;letter-spacing:-0.02em;margin:0}
+.rule-list{list-style:none;margin:0;padding:0}
+.rule-list li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;padding:16px 0;border-top:1px solid var(--color-line)}
+.rule-list li:last-child{border-bottom:1px solid var(--color-line)}
+.rule-list b{font-weight:500;color:var(--color-ink)}
+.rule-list span{color:var(--color-text-2)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--color-line)}
+.steps li:last-child{border-bottom:1px solid var(--color-line)}
+.steps .n{font-family:var(--font-display);font-weight:600;font-size:18px;color:var(--color-accent-ink);font-variant-numeric:tabular-nums}
+.steps h3{font-family:var(--font-display);font-weight:600;font-size:18px;margin:0 0 4px;color:var(--color-ink)}
+.steps p{margin:0;color:var(--color-text-2)}
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--color-line-on-ink)}
+.offer div{padding:24px 24px 0 0}
+.offer .big{font-family:var(--font-display);font-weight:600;font-size:56px;line-height:1;letter-spacing:-0.03em;color:var(--color-accent);font-variant-numeric:tabular-nums}
+.offer .cap{font-size:16px;color:var(--color-on-ink-muted);margin-top:12px;max-width:260px}
+.price-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.price-table th,.price-table td{text-align:left;padding:16px 12px 16px 0;border-bottom:1px solid var(--color-line);vertical-align:baseline}
+.price-table th{font-size:14px;font-weight:500;color:var(--color-muted)}
+.price-table td{font-size:17px;color:var(--color-text-2)}
+.price-table td.plan b{display:block;font-family:var(--font-display);font-weight:600;font-size:20px;color:var(--color-ink)}
+.price-table td.plan span{font-size:14px;color:var(--color-muted)}
+.price-table .old{color:var(--color-muted)}
+.price-table .new{font-family:var(--font-display);font-weight:600;font-size:24px;color:var(--color-ink)}
+.figure{margin:56px 0 0}
+.figure img{display:block;width:100%;height:auto;border-radius:var(--radius-card);box-shadow:0 0 0 1px var(--color-line),0 30px 60px -30px rgba(13,27,42,0.25)}
+.figure figcaption{font-size:14px;color:var(--color-muted);margin-top:12px}
+.scroll-x{overflow-x:auto}
+/* form */
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 24px}
+.form .full{grid-column:1 / -1}
+.form fieldset{border:none;margin:0;padding:0;min-width:0}
+.form legend,.form label.lab{display:block;font-weight:500;font-size:15px;color:var(--color-ink);margin:0 0 8px}
+.form .opt{font-weight:400;color:var(--color-muted)}
+.form .help{display:block;font-size:14px;color:var(--color-muted);margin:-4px 0 8px}
+.form input[type=text],.form input[type=email],.form input[type=number],.form select,.form textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--color-ink);background:var(--color-paper);border:1px solid var(--color-line-strong);border-radius:var(--radius-control);padding:10px 12px;min-height:44px}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus-visible,.form select:focus-visible,.form textarea:focus-visible{outline:2px solid var(--color-accent-ink);outline-offset:1px}
+.form .choice{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:4px 0;font-size:16px;color:var(--color-text-2)}
+.form .choice input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--color-accent-ink);flex:none}
+.form [aria-invalid=true]{border-color:#a3302f}
+.form .err{display:block;font-size:14px;color:#a3302f;margin-top:6px}
+.form .err:empty{display:none}
+.notice{border-radius:var(--radius-card);padding:20px 24px;font-size:16px}
+.notice.ok{background:var(--color-train);color:var(--color-train-ink)}
+.notice.bad{background:#fbeceb;color:#7d2423}
+.notice a{color:inherit;font-weight:500}
+.btn-ink{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:16px;font-weight:500;padding:14px 24px;border:none;border-radius:var(--radius-control);min-height:48px;text-decoration:none;cursor:pointer}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.prose h2{font-family:var(--font-display);font-weight:600;font-size:24px;margin:48px 0 12px;color:var(--color-ink)}
+.prose p,.prose li{font-size:17px;color:var(--color-text-2);max-width:680px}
+.prose ul{padding-left:20px}
+@media (max-width:860px){.form{grid-template-columns:minmax(0,1fr)}.offer{grid-template-columns:minmax(0,1fr)}.rule-list li{grid-template-columns:minmax(0,1fr);gap:4px}.sec{padding:80px 24px}.h2{font-size:32px}}
+</style>
+</head>
+<body>
+<div style="width: 100%; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6">
+<header class="on-ink" style="background: var(--color-ink); padding: 0 32px">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="/" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<svg viewBox="0 0 68 68" width="32" height="32" fill="none" aria-hidden="true">
+<circle cx="34" cy="34" r="32" style="stroke: var(--color-on-ink)" stroke-width="2"></circle>
+<path d="M14 14 L34 54 L54 14" style="stroke: var(--color-on-ink)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path>
+<line x1="34" y1="7" x2="34" y2="54" style="stroke: var(--color-accent)" stroke-width="2" stroke-linecap="round"></line>
+<line x1="27" y1="19" x2="41" y2="19" style="stroke: var(--color-accent)" stroke-width="1.8" stroke-linecap="round"></line>
+<circle cx="34" cy="7" r="2.4" style="fill: var(--color-accent)"></circle>
+</svg>
+<span style="font-family: var(--font-display); font-weight: 600; font-size: 19px; color: var(--color-on-ink); line-height: 1">Vellichor <span style="color: var(--color-accent)">Rota</span></span>
+</a>
+<div style="display: flex; align-items: center; gap: 32px">
+<div class="nav-links" style="display: flex; align-items: center; gap: 28px; font-size: 15px">
+<a class="nav-link" href="/#problem">The problem</a>
+<a class="nav-link" href="/#product">How it works</a>
+<a class="nav-link" href="/founding-practices/" aria-current="page" style="color: var(--color-on-ink)">Founding practices</a>
+<a class="nav-link" href="/#pricing">Pricing</a>
+<a class="nav-link" href="/#contact">Contact</a>
+</div>
+<a class="btn-accent" href="/founding-practices/#apply" style="font-size: 15px; font-weight: 500; padding: 12px 20px; border-radius: var(--radius-control); text-decoration: none; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Apply</a>
+</div>
+</nav>
+</header>
+<main>
+<section id="top" class="sec" style="padding-top: 80px; padding-bottom: 96px">
+<div class="wrap">
+<p style="font-size: 16px; font-weight: 500; color: var(--color-accent-ink); margin: 0 0 16px">Founding Practice Programme</p>
+<h1 style="font-family: var(--font-display); font-weight: 600; font-size: clamp(40px, 6vw, 72px); line-height: 1.02; letter-spacing: -0.03em; margin: 0 0 24px; max-width: 900px">Become a Vellichor Founding Practice.</h1>
+<p style="font-size: 21px; color: var(--color-text-2); max-width: 640px; margin: 0 0 40px">Help shape the future of clinical rota management in general practice. Ten practices will use Vellichor Rota free for three months, with our support, and tell us honestly what works.</p>
+<div style="display: flex; gap: 24px; align-items: center; flex-wrap: wrap">
+<a class="btn-ink" href="#apply">Apply to become a founding practice</a>
+<a class="text-link" href="mailto:sales@vellichortechnology.com?subject=Vellichor%20Rota%20demonstration%20request" style="font-size: 16px; font-weight: 500">Book a demonstration</a>
+</div>
+<figure class="figure">
+<div class="scroll-x"><img src="/rota-week-1500.webp" srcset="/rota-week-1500.webp 1500w, /rota-week.webp 3000w" sizes="(max-width: 1264px) 100vw, 1200px" width="1500" height="827" alt="A week of a GP practice clinical rota built by Vellichor Rota: each GP's morning and afternoon sessions with duty, coil clinics, registrar supervision, student supervision, tutorials, CME and annual leave, plus rows for registrar supervisors, medical students, the duty doctor and the late doctor." style="min-width: 900px"></div>
+<figcaption>A week built by Vellichor Rota from one training practice’s real rules. Names have been changed.</figcaption>
+</figure>
+</div>
+</section>
+<section id="problem" class="sec surface">
+<div class="qa wrap">
+<div><h2 class="h2">Why does a GP rota take so long?</h2></div>
+<div>
+<p class="lead">Because every session has to balance several things at once.</p>
+<p class="body">A practice manager has to fit clinical commitments, teaching, duty and leave around each other, and still leave enough appointments for patients. Most of the rules live in one person’s head, and one sickness absence can undo a week’s work.</p>
+<ul class="rule-list"><li><b>Clinical commitments</b><span>Duty, late sessions, procedure lists, external clinics and MDTs, each with its own day and its own GP.</span></li><li><b>Teaching</b><span>Registrar supervision every consulting session, tutorials, VTS days, student placements and sit-ins.</span></li><li><b>Leave and absence</b><span>Annual leave, study leave, CME and bank holidays, and what has to move when someone is away.</span></li><li><b>Appointment capacity</b><span>Every commitment takes appointments out of a GP’s week. The rota decides how many patients can be seen.</span></li></ul>
+</div>
+</div>
+</section>
+<section id="offer" class="sec on-ink" style="background: var(--color-ink)">
+<div class="qa wrap">
+<div><h2 class="h2" style="color: var(--color-on-ink)">The founding offer</h2></div>
+<div>
+<p class="lead" style="color: var(--color-on-ink)">Ten practices. Three months free. 30% off while you stay subscribed.</p>
+<p class="body" style="color: var(--color-on-ink-muted)">The free period starts when your practice’s setup is ready to run alongside your usual rota, not on the day you sign up. After three months there is no obligation to continue.</p>
+<div class="offer">
+<div><div class="big">10</div><div class="cap">founding practices in the programme</div></div>
+<div><div class="big">3</div><div class="cap">months free, from when your setup is ready</div></div>
+<div><div class="big">30%</div><div class="cap">off our standard subscription prices, for as long as you stay subscribed</div></div>
+</div>
+</div>
+</div>
+</section>
+<section id="receive" class="sec">
+<div class="qa wrap">
+<div><h2 class="h2">What do founding practices receive?</h2></div>
+<div>
+<p class="lead">A rota set up around your practice, and a say in what comes next.</p>
+<ul class="rule-list"><li><b>Personalised setup</b><span>We configure your GPs, sessions and rules with you, so you never start from a blank screen.</span></li><li><b>Three months free</b><span>From the point your setup is ready to run alongside your usual rota.</span></li><li><b>Founding pricing</b><span>30% off our standard subscription prices for as long as you stay subscribed, subject to the agreed terms.</span></li><li><b>Direct access to the founder</b><span>A practising GP partner, not a helpdesk.</span></li><li><b>Priority onboarding and support</b><span>Founding practices are set up and supported first.</span></li><li><b>Early access</b><span>New features reach founding practices before anyone else.</span></li><li><b>Influence</b><span>Your rules and feedback shape what Vellichor Rota does next.</span></li><li><b>No obligation</b><span>You don’t have to subscribe after the three free months.</span></li></ul>
+</div>
+</div>
+</section>
+<section id="ask" class="sec surface">
+<div class="qa wrap">
+<div><h2 class="h2">What do we ask in return?</h2></div>
+<div>
+<p class="lead">Your time, your rules and your honest view.</p>
+<ul class="rule-list"><li><b>Your current rota</b><span>Recent rotas and your standard working patterns.</span></li><li><b>Your rules</b><span>How duty, supervision, clinics and meetings work at your practice, written down with our help.</span></li><li><b>Checking the setup</b><span>Taking part in setting up and checking your configuration.</span></li><li><b>Time records</b><span>Recording how long the rota takes, before and after, so the time saved is measured properly.</span></li><li><b>Honest feedback</b><span>Structured feedback, including what doesn’t work.</span></li><li><b>Reporting problems</b><span>Telling us about scheduling errors and anything hard to use.</span></li><li><b>Evaluation meetings</b><span>A small number of agreed review meetings.</span></li></ul>
+<p class="body" style="margin-top: 24px">We will never ask for a positive testimonial as a condition of joining or of your pricing. Honest feedback is the point.</p>
+</div>
+</div>
+</section>
+<section id="who" class="sec">
+<div class="qa wrap">
+<div><h2 class="h2">Who should apply?</h2></div>
+<div>
+<p class="lead">Practices whose rota takes real time and real thought.</p>
+<p class="body">We especially want to hear from:</p>
+<ul class="rule-list"><li><b>Training practices</b><span>With registrars, supervision, tutorials and VTS days to plan around.</span></li><li><b>Non-training practices</b><span>Smaller teams with their own duty and clinic patterns.</span></li><li><b>Larger practices</b><span>Where many GPs and commitments have to fit together.</span></li><li><b>Multi-site practices</b><span>Where who works where matters as much as when.</span></li><li><b>Complex rotas</b><span>Unusual duty arrangements, outside commitments or rules nobody else has.</span></li></ul>
+<p class="body" style="margin-top: 24px">We will start with practices similar to the one Vellichor Rota was built in, then broaden. If you’re not sure you fit, apply anyway and tell us why.</p>
+</div>
+</div>
+</section>
+<section id="how" class="sec surface">
+<div class="qa wrap">
+<div><h2 class="h2">How does the programme work?</h2></div>
+<div>
+<p class="lead">Seven stages, from application to evaluation.</p>
+<ol class="steps">
+<li><span class="n">1</span><div><h3>Application</h3><p>A short form, about five minutes. We read every one.</p></div></li>
+<li><span class="n">2</span><div><h3>Discovery call</h3><p>We show you Vellichor Rota and learn how your rota works today. You decide whether to go ahead, and we agree the terms in writing.</p></div></li>
+<li><span class="n">3</span><div><h3>Baseline measurement</h3><p>You record how long your current rota takes, so there is something real to compare against.</p></div></li>
+<li><span class="n">4</span><div><h3>Setup</h3><p>Your team completes our onboarding questionnaire, and we turn your rules into your practice’s configuration.</p></div></li>
+<li><span class="n">5</span><div><h3>Side-by-side month</h3><p>Month one of three free months. Vellichor Rota builds your rota alongside your usual process, and we resolve every difference.</p></div></li>
+<li><span class="n">6</span><div><h3>Using it</h3><p>Once your clinical lead approves it, you use Vellichor Rota for real: with our support in month two, and on your own in month three.</p></div></li>
+<li><span class="n">7</span><div><h3>Evaluation</h3><p>We review the time taken, the rota’s accuracy and how easy it was. Then you decide whether to subscribe.</p></div></li>
+</ol>
+<p class="body" style="margin-top: 24px">Your existing rota process stays available throughout, so you always have something to fall back on.</p>
+</div>
+</div>
+</section>
+<section id="pricing" class="sec">
+<div class="qa wrap">
+<div><h2 class="h2">What does it cost afterwards?</h2></div>
+<div>
+<p class="lead">Nothing for three months. Then 30% off our standard prices.</p>
+<div class="scroll-x">
+<table class="price-table">
+<thead><tr><th scope="col">Plan</th><th scope="col">Standard price</th><th scope="col">Founding price</th></tr></thead>
+<tbody>
+<tr><td class="plan"><b>Small</b><span>Up to 6 GPs</span></td><td class="old">£690 a year</td><td><span class="new">£483</span> a year</td></tr>
+<tr><td class="plan"><b>Standard</b><span>7–12 GPs, or any training practice</span></td><td class="old">£990 a year</td><td><span class="new">£693</span> a year</td></tr>
+<tr><td class="plan"><b>Large</b><span>13 or more GPs, non-training</span></td><td class="old">£1,490 a year</td><td><span class="new">£1,043</span> a year</td></tr>
+</tbody>
+</table>
+</div>
+<ul class="prose" style="margin: 24px 0 0; padding-left: 20px">
+<li>One-off setup fee: £250.</li>
+<li>All prices exclude VAT.</li>
+<li>Training practices are on the Standard plan whatever their size.</li>
+<li>The 30% discount applies to our standard prices at the time, for as long as you stay subscribed, subject to the agreed terms.</li>
+<li>No obligation to subscribe after the three free months.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="faq" class="sec surface">
+<div class="qa wrap">
+<div><h2 class="h2">Questions practices ask</h2></div>
+<div>
+<div style="border-top: 1px solid var(--color-line-strong)"><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">Do you need any patient data?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">No. Vellichor Rota works with staff names, working sessions, leave and meeting dates. Please don’t send us anything about patients.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">Does it work with EMIS or SystmOne?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">It runs alongside them and doesn’t connect to them. You publish the rota, then set up sessions in your clinical system as you do now. It runs in Chrome or Edge, prints, and downloads for Word.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">Where is our rota information kept?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">In the current version, on your practice’s own computer, in the browser, with backup files you control. If that changes during the programme, we will explain how before anything moves.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">What if our rules are unusual?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">Tell us on the application. For each rule we will tell you honestly whether Vellichor Rota handles it today, whether we need to add it, or whether it needs more thought. Learning these rules is part of the point of the programme.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">How do we know the rota is right?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">Your first month runs side by side with your usual rota and we check every difference. Nothing is used for real until your practice’s clinical lead has approved it, and Vellichor Rota flags anything it couldn’t fit rather than hiding it.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">How much of our time will it take?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">A discovery call, the onboarding questionnaire, checking your first rota, short monthly time records and a few review meetings. We will agree the details with you before you start.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">What are the contract terms?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">They are set out in writing and agreed with you before the programme starts. There is no obligation to subscribe after the three free months.</p>
+</details><details style="border-bottom: 1px solid var(--color-line-strong)">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; min-height: 44px; font-family: var(--font-display); font-weight: 500; font-size: 19px; color: var(--color-ink)">Can we leave the programme?<span class="faq-plus" aria-hidden="true" style="font-size: 24px; color: var(--color-accent-ink); line-height: 1">+</span></summary>
+<p style="margin: 0 0 24px; font-size: 17px; color: var(--color-text-2); max-width: 640px">Yes. Taking part doesn’t commit you to subscribing, and your existing rota process stays available throughout. The written terms will set out how leaving works.</p>
+</details></div>
+</div>
+</div>
+</section>
+<section id="apply" class="sec">
+<div class="qa wrap">
+<div>
+<h2 class="h2">Apply to become a founding practice</h2>
+<p class="body" style="margin-top: 16px">About five minutes. We will reply to every application.</p>
+</div>
+<div>
+<div id="form-result" role="status" aria-live="polite" tabindex="-1"></div>
+<form id="apply-form" class="form" name="founding-application" method="POST" action="/founding-practices/thanks/" data-netlify="true" netlify-honeypot="company_website" novalidate>
+<input type="hidden" name="form-name" value="founding-application">
+<p class="hp"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
+<p class="full notice" style="background: var(--color-surface); color: var(--color-text-2); margin: 0">Please don’t include any patient information in this form.</p>
+
+<div class="full"><label class="lab" for="practice_name">Practice name</label><input type="text" id="practice_name" name="practice_name" required maxlength="120" autocomplete="organization"><span class="err" id="practice_name-err"></span></div>
+<div><label class="lab" for="ods_code">ODS code <span class="opt">(optional)</span></label><span class="help">For example A12345</span><input type="text" id="ods_code" name="ods_code" maxlength="6" pattern="[A-Za-z][0-9]{5}" autocapitalize="characters"><span class="err" id="ods_code-err"></span></div>
+<div><label class="lab" for="postcode">Postcode</label><span class="help">Of your main site</span><input type="text" id="postcode" name="postcode" required maxlength="8" autocomplete="postal-code" autocapitalize="characters"><span class="err" id="postcode-err"></span></div>
+<div class="full"><label class="lab" for="location">Town or area</label><input type="text" id="location" name="location" required maxlength="80" autocomplete="address-level2"><span class="err" id="location-err"></span></div>
+
+<div><label class="lab" for="contact_name">Your name</label><span class="help">Practice manager or rota coordinator</span><input type="text" id="contact_name" name="contact_name" required maxlength="80" autocomplete="name"><span class="err" id="contact_name-err"></span></div>
+<div><label class="lab" for="contact_role">Your role</label><span class="help">&nbsp;</span><select id="contact_role" name="contact_role" required><option value="">Choose</option><option>Practice manager</option><option>Rota coordinator</option><option>Assistant or deputy practice manager</option><option>GP partner</option><option>Other</option></select><span class="err" id="contact_role-err"></span></div>
+<div class="full"><label class="lab" for="email">Email address</label><input type="email" id="email" name="email" required maxlength="120" autocomplete="email"><span class="err" id="email-err"></span></div>
+
+<div><label class="lab" for="gp_count">Number of GPs</label><span class="help">Including salaried GPs, not registrars</span><input type="number" id="gp_count" name="gp_count" required min="1" max="80" inputmode="numeric"><span class="err" id="gp_count-err"></span></div>
+<div><label class="lab" for="list_size">Approximate list size</label><span class="help">&nbsp;</span><select id="list_size" name="list_size" required><option value="">Choose</option><option>Under 5,000 patients</option><option>5,000 to 10,000</option><option>10,000 to 15,000</option><option>15,000 to 20,000</option><option>20,000 to 30,000</option><option>Over 30,000</option></select><span class="err" id="list_size-err"></span></div>
+<div><label class="lab" for="sites">Number of sites</label><input type="number" id="sites" name="sites" required min="1" max="20" inputmode="numeric"><span class="err" id="sites-err"></span></div>
+
+<fieldset class="full"><legend>Are you a training practice?</legend>
+<label class="choice"><input type="radio" name="training_practice" value="Yes" required> Yes</label>
+<label class="choice"><input type="radio" name="training_practice" value="No"> No</label>
+<span class="err" id="training_practice-err"></span></fieldset>
+<div id="reg-wrap"><label class="lab" for="registrars">Number of GP registrars <span class="opt">(usually)</span></label><input type="number" id="registrars" name="registrars" min="0" max="30" inputmode="numeric"><span class="err" id="registrars-err"></span></div>
+<fieldset class="full"><legend>Do you host medical students?</legend>
+<label class="choice"><input type="radio" name="medical_students" value="Yes" required> Yes</label>
+<label class="choice"><input type="radio" name="medical_students" value="No"> No</label>
+<span class="err" id="medical_students-err"></span></fieldset>
+
+<div><label class="lab" for="current_method">How do you build the rota now?</label><select id="current_method" name="current_method" required><option value="">Choose</option><option>Excel or Word</option><option>Paper or whiteboard</option><option>Rota or HR software</option><option>Our clinical system</option><option>A mix of these</option><option>Something else</option></select><span class="err" id="current_method-err"></span></div>
+<div><label class="lab" for="monthly_time">Time spent on it each month</label><select id="monthly_time" name="monthly_time" required><option value="">Choose</option><option>Under 2 hours</option><option>2 to 5 hours</option><option>5 to 10 hours</option><option>10 to 20 hours</option><option>Over 20 hours</option><option>Not sure</option></select><span class="err" id="monthly_time-err"></span></div>
+
+<div class="full"><label class="lab" for="difficulties">What makes your rota hard?</label><span class="help">A few sentences is plenty.</span><textarea id="difficulties" name="difficulties" required maxlength="1500"></textarea><span class="err" id="difficulties-err"></span></div>
+<div class="full"><label class="lab" for="unusual">Anything unusual about how you schedule? <span class="opt">(optional)</span></label><span class="help">For example outside commitments, unusual duty arrangements, or rules that only apply to you.</span><textarea id="unusual" name="unusual" maxlength="1500"></textarea></div>
+
+<fieldset class="full"><legend>Would you take part in the evaluation?</legend><span class="help">Recording rota time before and after, and a few review meetings.</span>
+<label class="choice"><input type="radio" name="evaluation" value="Yes" required> Yes</label>
+<label class="choice"><input type="radio" name="evaluation" value="Possibly, I would like to discuss it"> Possibly, I would like to discuss it</label>
+<label class="choice"><input type="radio" name="evaluation" value="No"> No</label>
+<span class="err" id="evaluation-err"></span></fieldset>
+
+<div class="full"><label class="choice"><input type="checkbox" name="contact_permission" value="Yes" required> <span>Vellichor Technology may contact me about this application. Read our <a class="text-link" href="/privacy/">privacy notice</a>.</span></label><span class="err" id="contact_permission-err"></span></div>
+
+<div class="full"><button type="submit" class="btn-ink" id="apply-btn">Send application</button></div>
+</form>
+</div>
+</div>
+</section>
+<script>
+(function () {
+  var f = document.getElementById('apply-form'), out = document.getElementById('form-result'), btn = document.getElementById('apply-btn');
+  var regWrap = document.getElementById('reg-wrap');
+  function syncReg() { var y = f.querySelector('input[name=training_practice]:checked'); regWrap.hidden = !(y && y.value === 'Yes'); }
+  f.querySelectorAll('input[name=training_practice]').forEach(function (r) { r.addEventListener('change', syncReg); }); syncReg();
+  var msgs = { valueMissing: 'Please fill this in.', typeMismatch: 'Please enter a valid email address.', patternMismatch: 'ODS codes are a letter followed by five numbers.', rangeUnderflow: 'Please enter a number in range.', rangeOverflow: 'Please enter a number in range.', badInput: 'Please enter a number.' };
+  function check() {
+    var first = null;
+    f.querySelectorAll('input,select,textarea').forEach(function (el) {
+      if (!el.name || el.type === 'hidden' || el.closest('.hp')) return;
+      var errEl = document.getElementById(el.name + '-err'); if (!errEl) return;
+      if (el.type === 'radio' && el !== f.querySelector('input[name=' + el.name + ']')) return;
+      var v = el.validity, msg = '';
+      if (!v.valid) for (var k in msgs) if (v[k]) { msg = (k === 'valueMissing' && (el.type === 'radio')) ? 'Please choose one.' : (k === 'valueMissing' && el.type === 'checkbox') ? 'Please tick this so we can reply to you.' : msgs[k]; break; }
+      if (!msg && el.name === 'postcode' && !/^[A-Za-z]{1,2}[0-9][A-Za-z0-9]? ?[0-9][A-Za-z]{2}$/.test(el.value.trim())) msg = 'Please enter a full UK postcode.';
+      errEl.textContent = msg;
+      if (el.type !== 'radio' && el.type !== 'checkbox') el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+      if (msg) { el.setAttribute('aria-describedby', errEl.id); if (!first) first = el; }
+    });
+    if (first) first.focus();
+    return !first;
+  }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!check()) return;
+    btn.disabled = true; btn.textContent = 'Sending…';
+    var body = new URLSearchParams(new FormData(f)).toString();
+    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
+      .then(function (r) { if (!r.ok) throw new Error(r.status);
+        f.hidden = true;
+        out.innerHTML = '<div class="notice ok"><strong>Thank you, your application has been sent.</strong><br>We will reply by email. If you don’t hear from us, please email <a href="mailto:admin@vellichortechnology.com">admin@vellichortechnology.com</a>.</div>';
+        out.focus(); })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = 'Send application';
+        out.innerHTML = '<div class="notice bad"><strong>Sorry, your application didn’t send.</strong><br>Your answers are still in the form. Please try again, or email them to <a href="mailto:admin@vellichortechnology.com?subject=Founding%20Practice%20application">admin@vellichortechnology.com</a>.</div>';
+        out.focus(); });
+  });
+})();
+</script>
+</main>
+<footer class="on-ink" style="background: var(--color-ink-deep); padding: 64px 32px 40px">
+<div style="max-width: 1200px; margin: 0 auto">
+<div style="font-family: var(--font-display); font-weight: 600; font-size: 72px; line-height: 1; letter-spacing: -0.03em; color: var(--color-on-ink); margin: 0 0 40px">Vellichor Technology</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px; border-top: 1px solid var(--color-line-on-ink); font-size: 14px; color: var(--color-on-ink-muted)">
+<span>Intelligent healthcare infrastructure</span>
+<span><a href="/privacy/" style="color: var(--color-on-ink-muted)">Privacy</a> · vellichortechnology.com</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
