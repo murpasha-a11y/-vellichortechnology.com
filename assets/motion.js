@@ -12,13 +12,9 @@
   bar.setAttribute('aria-hidden', 'true');
   document.body.appendChild(bar);
 
-  // 2. 3D hero board: the first figure on the page
+  // 2. Hero rota: cells pop in and the numbers count up
   const hero = document.querySelector('main figure, #top figure, section figure');
-  let board = null;
   if (hero) {
-    board = hero.querySelector('img') ? hero.querySelector('img') : hero;
-    hero.parentElement.classList.add('vx-stage');
-    board.classList.add('vx-board');
     // rota cells pop in, row by row
     const cells = [...hero.querySelectorAll('div[style*="border-radius: 6px"]')];
     cells.forEach((c) => c.classList.add('vx-cell'));
@@ -31,25 +27,11 @@
         const step = (now) => { const k = clamp((now - t0) / dur, 0, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
         requestAnimationFrame(step);
       });
-    if (hover) {
-      hero.addEventListener('pointermove', (e) => {
-        const r = hero.getBoundingClientRect();
-        board.style.setProperty('--vx-py', (((e.clientX - r.left) / r.width) - 0.5) * 4 + 'deg');
-      });
-      hero.addEventListener('pointerleave', () => board.style.setProperty('--vx-py', '0deg'));
-    }
   }
 
   const onScroll = () => {
     const max = root.scrollHeight - innerHeight;
     bar.style.transform = 'scaleX(' + (max > 0 ? scrollY / max : 0) + ')';
-    if (board) {
-      const t = clamp(scrollY / 380, 0, 1);  // flat once you have scrolled to it
-      board.style.setProperty('--vx-rx', (16 * (1 - t)).toFixed(2) + 'deg');
-      board.style.setProperty('--vx-rz', (-2.5 * (1 - t)).toFixed(2) + 'deg');
-      board.style.setProperty('--vx-ty', (24 * (1 - t)).toFixed(1) + 'px');
-      board.style.setProperty('--vx-sh', (0.35 - 0.2 * t).toFixed(2));
-    }
   };
   let ticking = false;
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { onScroll(); ticking = false; }); } }, { passive: true });
@@ -78,17 +60,6 @@
   // price cards that appear when switching monthly / annual
   document.addEventListener('click', (e) => {
     if (e.target.closest('[data-billing-btn]')) setTimeout(() => document.querySelectorAll('.plans .vx-r').forEach((c) => c.classList.add('vx-in')), 0);
-  });
-
-  // 4. Price cards tilt towards the pointer
-  if (hover) document.querySelectorAll('.plans > div').forEach((card) => {
-    card.classList.add('vx-tilt');
-    card.addEventListener('pointermove', (e) => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--vx-tx2', (((e.clientX - r.left) / r.width) - 0.5) * 8 + 'deg');
-      card.style.setProperty('--vx-ty2', -(((e.clientY - r.top) / r.height) - 0.5) * 8 + 'deg');
-    });
-    card.addEventListener('pointerleave', () => { card.style.setProperty('--vx-tx2', '0deg'); card.style.setProperty('--vx-ty2', '0deg'); });
   });
 
   // 5. FAQ answers open and close smoothly

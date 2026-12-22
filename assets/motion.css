@@ -1,26 +1,19 @@
 /* Vellichor motion layer: scroll progress, sticky header and questions,
-   3D hero rota, scroll reveals, tilting price cards, smooth FAQ.
+   hero rota pop-in, scroll reveals, smooth FAQ.
    Everything here is off for people who ask for reduced motion. */
 .vx-progress{position:fixed;inset:0 0 auto 0;height:3px;background:var(--color-accent);transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
 header.on-ink{position:sticky;top:0;z-index:50}
 @media (min-width:861px){
   .qa>div:first-child{position:sticky;top:112px;align-self:start}
 }
-/* 3D hero board */
-.vx-stage{perspective:1600px;perspective-origin:50% 0}
-.vx-board{transform-origin:50% 0;transform:rotateX(var(--vx-rx,0deg)) rotateZ(var(--vx-rz,0deg)) rotateY(var(--vx-py,0deg)) translateY(var(--vx-ty,0px));transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .3s;will-change:transform;box-shadow:0 40px 80px -40px rgba(13,27,42,var(--vx-sh,.35))}
 .vx-js .vx-cell{opacity:0;transform:translateY(8px) scale(.96)}
 .vx-js .vx-cell.vx-on{opacity:1;transform:none;transition:opacity .45s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
 /* scroll reveals */
 .vx-js .vx-r{opacity:0;transform:translateY(28px);transition:opacity .7s ease var(--vx-d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--vx-d,0ms)}
 .vx-js .vx-r.vx-in{opacity:1;transform:none}
-/* price cards tilt */
-.vx-tilt{transform:perspective(900px) rotateX(var(--vx-ty2,0deg)) rotateY(var(--vx-tx2,0deg));transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
-.vx-tilt:hover{box-shadow:0 30px 60px -30px rgba(13,27,42,.35)}
 /* FAQ */
 details.vx-anim{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   .vx-progress{display:none}
-  .vx-board,.vx-tilt{transform:none!important;transition:none!important}
   .vx-js .vx-r,.vx-js .vx-cell{opacity:1!important;transform:none!important;transition:none!important}
 }
